@@ -1,4 +1,5 @@
 # IBM Integration Bus
+[home](https://github.com/happywc/myfavorites/wiki)
 
 ##小技巧
 

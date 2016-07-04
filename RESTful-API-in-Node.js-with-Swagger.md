@@ -1,6 +1,5 @@
 ![](https://scotch.io/wp-content/uploads/2016/05/VqhPKCSVT9KV0Hh4Fc5Q_logswagger.jpg)
 
-#Speed up your RESTful API development in Node.js with Swagger
 #使用Swagger快速创建基于Node.js的Restful API（原文以及翻译）
 
 [原文链接](https://scotch.io/tutorials/speed-up-your-restful-api-development-in-node-js-with-swagger)
@@ -8,8 +7,9 @@
 作者：[Samuele Zaza](https://scotch.io/author/samuxyz)
 
 
-# Introduction
+# 介绍
 
+起因是我和我的朋友在开始一个应用于手机市场的app的项目时，我负责写服务端，一个简单的web API。当他
 So it happened I started this project with friend of mine, a new app to launch on the mobile market. I offered to write the server-side, a simple web API. Once he got my code he immediately asked me "Sam how do I know the routes and so on?! Write a documentation or something!". And then... Swagger came up.
 
 I presume many of you encountered this situation before or will in the future, a developer may write the best web API service but without proper documentation how can other developers discover and use it? So in this tutorial I want to introduce [Swagger](http://swagger.io/), a famous open-source framework to help you write RESTful APIs.

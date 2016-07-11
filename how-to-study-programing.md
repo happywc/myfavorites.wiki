@@ -30,7 +30,7 @@ git 是新手的时光机。我认为如果一般人学习任何编程语言，�
 
 Redmine 是一套专案管理系统。不过在这里我是利用它的“树状 ticket 系统”去规划我的练习。
 
-![](http://static.oschina.net/uploads/space/2016/0711/075652_LAWK_1774694.png)
+![](http://user-image.logdown.io/user/1/blog/317/post/772001/qXZyvMQFSCyyIMITmDZD_Screen%20Shot%20on%202016-07-09%20at%2002-32-31.png)
 
 我运用的方法如下：
 

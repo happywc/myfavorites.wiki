@@ -1,6 +1,6 @@
 #我学习编程的一些秘诀
 
-[链接](http://www.oschina.net/news/75096/i-learn-some-secrets-programming)
+引自[链接](http://www.oschina.net/news/75096/i-learn-some-secrets-programming)
 
 [原文链接](http://blog.xdite.net/posts/2016/07/09/how-did-i-learn-a-new-skill)
 

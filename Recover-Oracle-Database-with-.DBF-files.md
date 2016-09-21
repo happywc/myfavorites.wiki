@@ -1,7 +1,8 @@
 #只有.dbf数据文件进行数据库恢复
 
-    源自[eric0435](http://blog.itpub.net/26015009/viewspace-714742/)
-    分类： Linux
+源自[eric0435](http://blog.itpub.net/26015009/viewspace-714742/)
+  
+分类： Linux
 
 由于数据库服务器崩溃，造成了无法进入系统进行数据库备份，只能把oracle相关文件拷贝出来。对于拷贝出来的文件在测试机上进行一次不完全恢复，具体流程如下所示：
 

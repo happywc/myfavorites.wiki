@@ -48,6 +48,7 @@
 （只要DBF就可以了，日志和控制文件不要）。
 4. 以sysdba进入并执行startup nomount。把数据库启动到nomount状态。
 5. 从第2步备份出来trace文件中拷贝CREATE CONTROLFILE部分语句来重建控制文件。此处应根据实际情况增删表空间文件记录，如以下黑体部分则为新增记录。
+
     ```sql
     CREATE CONTROLFILE   set Database ocp  resetlogs
         MAXLOGFILES 16
@@ -69,6 +70,7 @@
     ```
 6. `Shutdown immediate`
 7. 在admin\pfile目录下的init.ora里加入隐含参数：
+
     ```
     _allow_resetlogs_corruption=true
     _allow_terminal_recovery_corruption=true
